@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+results/
+
+__pycache__/
+*.py[cod]
+
+output.xml
+log.html
+report.html
+selenium-screenshot-*.png
